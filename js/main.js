@@ -108,14 +108,14 @@
         let s = '';
         for (let k = 0; k <= steps; k++) {
           const v = lo + (k / steps) * (hi - lo);
-          s += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--hair)"/>`;
+          s += `<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"/>`;
           s += `<text x="${pad.l - 8}" y="${y(v) + 4}" text-anchor="end" font-size="13" fill="var(--muted)">${v.toFixed(1)}${esc(unit)}</text>`;
         }
         s += `<path d="${data.map((d, i) => `${i ? 'L' : 'M'}${x(i)} ${y(d[1])}`).join(' ')}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
         data.forEach((d, i) => {
           const last = i === data.length - 1;
           if (!small || i % 2 === 0 || last) s += `<text x="${x(i)}" y="${H - 14}" text-anchor="middle" font-size="13" fill="var(--muted)">${esc(d[0])}</text>`;
-          s += `<circle cx="${x(i)}" cy="${y(d[1])}" r="${last ? 7 : 5}" fill="${last ? 'var(--rani)' : 'var(--paper)'}" stroke="${last ? 'var(--rani)' : 'var(--ink)'}" stroke-width="2.5"/>`;
+          s += `<circle cx="${x(i)}" cy="${y(d[1])}" r="${last ? 7 : 5}" fill="${last ? 'var(--rose)' : 'var(--card)'}" stroke="${last ? 'var(--rose)' : 'var(--ink)'}" stroke-width="2.5"/>`;
           if (!small || last || i === 0) s += `<text x="${x(i)}" y="${y(d[1]) - 14}" text-anchor="middle" font-size="13" font-weight="700" fill="var(--ink)">${esc(d[1])}${esc(unit)}</text>`;
         });
         svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
