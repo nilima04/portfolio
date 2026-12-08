@@ -227,3 +227,11 @@ details > div { padding: 0 18px 16px; }
 /* Saffron buttons keep dark text even inside green bands (8:1 contrast) */
 .green .btn-primary, .green .btn-primary:hover { color: #1C2B29; text-decoration: none; }
 @media (max-width: 800px) { .jali { width: 70%; opacity: .08; } }
+
+/* Coursework image slot and link lists */
+.slot-fig { margin: 16px 0 0; }
+.slot { aspect-ratio: 16 / 10; display: grid; place-items: center; text-align: center; padding: 12px; border: 2px dashed var(--line); border-radius: 8px; color: var(--muted); font-weight: 600; background: var(--wash); }
+.slot-fig img { width: 100%; border-radius: 8px; border: 1px solid var(--line); }
+.slot-fig figcaption { margin-top: 8px; font-size: .9rem; color: var(--muted); }
+.link-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.link-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
