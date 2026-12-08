@@ -1,6 +1,6 @@
 # Nilima Rahman — Portfolio
 
-Semantic HTML, CSS, and a small amount of vanilla JavaScript. No framework, no build step. The code was vibe-coded with Claude (AI) with my professor's permission; all written content and images are my own.
+Semantic HTML, CSS, and a small amount of vanilla JavaScript. No framework, no build step. The code was vibe-coded with Claude (AI); all written content and images are my own.
 
 ## Files
 
