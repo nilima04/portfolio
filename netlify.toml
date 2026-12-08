@@ -1,0 +1,11 @@
+# Plain HTML site: no build step, publish the repo root.
+[build]
+  publish = "."
+
+# Security headers (Netlify lets you set these; GitHub Pages does not).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
